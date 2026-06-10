@@ -14,6 +14,3 @@ A lightweight, windowless utility to remap the Windows `Copilot` key (`Win + Shi
 ## 🛑 How to Stop
 1. Open **Task Manager** (`Ctrl + Shift + Esc`).
 2. End task for `key_remap.exe` and delete the file.
-
-## 📄 License
-[MIT License](LICENSE)
